@@ -108,6 +108,7 @@
 | [Tinycloud](https://tinycloud.sh/) | cli | Agent CLI for deep video work | |
 | [Trae](https://www.trae.ai/) | ide | Built by ByteDance | |
 | [Trae CN](https://www.trae.cn/) | ide | ByteDance's regional Trae product | |
+| [Trina AX](https://github.com/trina-app/trina-ax) | gui, oss | Built by the Trina team | |
 | [Universal](https://github.com/vercel-labs/skills#supported-agents) | | Generic adapter target for unsupported agents | |
 | [v0](https://v0.app/) | app-builder | Built by Vercel | |
 | [Vibe Kanban](https://www.vibekanban.com/) | gui | | |
