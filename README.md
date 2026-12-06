@@ -92,6 +92,7 @@
 | [Pi](https://github.com/badlogic/pi-mono) | cli, oss | | |
 | [Pochi](https://getpochi.com/) | extension, oss | Built by TabbyML | |
 | [PromptScript](https://getpromptscript.dev/) | oss | Compiles .prs prompts to agent configs | |
+| [Puffin Coder](https://puffincoder.com/) | extension | VS Code agent that runs easy steps on cheap models and escalates hard ones; free tier, no API key needed | |
 | [Qoder](https://qoder.com/) | ide | Built by Alibaba | [200 free Ultimate calls for Personal plans through Jul 30](https://docs.qoder.com/events/ultimatefreecalls) |
 | [Qoder CN](https://www.alibabacloud.com/help/en/lingma/billing-description) | ide | Alibaba's regional Qoder product | |
 | [Qwen Code](https://github.com/QwenLM/qwen-code) | cli, oss | Built by Alibaba | |
