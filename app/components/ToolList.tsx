@@ -199,7 +199,7 @@ export function ToolList({ tools }: { tools: Tool[] }) {
           onChange={(event) => setPromosOnly(event.target.checked)}
           className="h-4 w-4 accent-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         />
-        Show current promotions only
+        Show free tiers and deals only
       </label>
 
       <Reorder.Group
