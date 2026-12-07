@@ -3,7 +3,7 @@ import { parseReadme } from "@/lib/parseReadme";
 import { ToolList } from "./components/ToolList";
 
 const REPO_URL = "https://github.com/ohong/awesome-coding-ai";
-const PROMO_AUDIT_URL = `${REPO_URL}/blob/main/docs/research/coding-agent-promotions-2026-07-23.md`;
+const PROMO_AUDIT_URL = `${REPO_URL}/blob/main/docs/research/coding-agent-promotions-2026-12-06.md`;
 
 export default function Home() {
   const tools = parseReadme();
@@ -37,7 +37,7 @@ export default function Home() {
             Hit the usage limit on your AI coding tool again? Give one of these a shot!
           </p>
           <p className="mt-3 text-[12px] font-mono text-neutral-400">
-            Promotions verified July 23, 2026.{" "}
+            Free tiers and deals checked December 6, 2026.{" "}
             <a
               href={PROMO_AUDIT_URL}
               target="_blank"

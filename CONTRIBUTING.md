@@ -17,7 +17,7 @@ Each row requires:
 | **Name** | ✅ | Tool name as a markdown link: `[Name](https://url.com)` |
 | **Tags** | Optional | Comma-separated tags (see below) |
 | **Notes** | Optional | Brief description, e.g. "Built by Anthropic" |
-| **Promo** | Optional | Short live promotion as a markdown link to an official first-party source |
+| **Promo** | Optional | Short current free tier, trial, or subsidized offer as a markdown link to an official first-party source |
 
 ### Available Tags
 
@@ -27,6 +27,7 @@ Each row requires:
 - `background` — Async/remote execution without active user steering
 - `app-builder` — No-code "vibe coding" web platforms
 - `gui` — Graphic interface for orchestrating agents / swarms
+- `gateway` — Shared inference provider, not a standalone coding agent
 - `oss` — Open source
 - `extension` — An extension/plugin for an editor or IDE not owned by the product
 

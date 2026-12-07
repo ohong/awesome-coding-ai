@@ -14,76 +14,78 @@
 
 | Name | Tags | Notes | Promo |
 |------|------|-------|-------|
-| [AdaL](https://sylph.ai/) | cli | Self-evolving agent by SylphAI | |
+| [AdaL](https://sylph.ai/) | cli | Paid hosted inference; bring your own account or key, or check student pricing |  |
 | [Agent Island](https://www.agent-island.dev/) | oss | Local status companion for Claude Code and Codex | |
 | [agenttrace](https://github.com/luoyuctl/agenttrace) | cli, oss | Local TUI and reports for coding-agent session observability | |
 | [AI-Autocomplete](https://github.com/fsiovn/ai-autocomplete) | extension, oss | Lightweight BYOK inline code autocomplete for VS Code | |
 | [AiderDesk](https://github.com/hotovo/aider-desk) | gui, oss | Desktop GUI for Aider | |
-| [Amp](https://ampcode.com/) | cli | Built by Sourcegraph | |
-| [Antigravity](https://antigravity.google/) | ide | Built by Google | |
-| [Antigravity CLI](https://antigravity.google/) | cli | Google terminal agent; successor to Gemini CLI | |
+| [Amp](https://ampcode.com/) | cli | Hobby is free with your own model subscription/key; no included hosted inference |  |
+| [Antigravity](https://antigravity.google/) | ide | Google agent IDE; shared allowance across Antigravity surfaces | [Free baseline agent quota, refreshed weekly](https://antigravity.google/pricing/) |
+| [Antigravity CLI](https://antigravity.google/) | cli | Successor to Gemini CLI; shares Antigravity quota, not a separate allowance |  |
 | [Anything](https://www.createanything.com/) | app-builder | | |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | oss | Chatbot platform with agent skills | |
-| [Augment](https://www.augmentcode.com/) | cli | | [30,000-credit trial (card required)](https://www.augmentcode.com/blog/augment-codes-pricing-is-changing) |
-| [Autohand Code CLI](https://autohand.ai/code/) | cli, oss | Free with your own keys or local models | |
+| [Augment](https://www.augmentcode.com/) | cli | Auggie coding agent; check current plan and signup terms |  |
+| [Autohand Code CLI](https://autohand.ai/code/) | cli, oss | Hosted inference, BYOK or local models; hosted free tier requires eligibility | [Free: 100 hosted responses/month, 15 per rolling 5 hours](https://docs.autohand.ai/getting-started/plans-and-pricing/free) |
 | [Better Agent](https://github.com/ofekron/better-agent) | gui | Local workspace for parallel coding-agent CLI sessions | |
 | [Bolt AI](https://bolt.new/) | app-builder | | |
 | [Cerebras Code](https://www.cerebras.ai/blog/introducing-cerebras-code) | cli | | |
-| [Claude Code](https://www.claude.com/product/claude-code) | own-model, cli, background | Built by Anthropic | [50% more weekly usage for eligible plans through Aug 19](https://support.claude.com/en/articles/15910845-claude-code-may-august-2026-weekly-limits-promotion) |
+| [Claude Code](https://www.claude.com/product/claude-code) | own-model, cli, background | Anthropic terminal agent; Claude subscription or separately billed API usage |  |
 | [Cline](https://cline.bot/) | | | |
 | [cmux](https://www.cmux.dev/) | gui | | |
 | [Code Studio](https://www.syncfusion.com/code-studio/) | ide | Built by Syncfusion | |
 | [CodeArts Agent](https://www.huaweicloud.com/intl/en-us/product/codearts.html) | ide | Built by Huawei Cloud | |
-| [CodeBuddy](https://www.codebuddy.ai/) | ide | Built by Tencent | [Pro $9.95/mo (was $19.90)](https://www.codebuddy.ai/docs/ide/Account/pricing) |
+| [CodeBuddy](https://www.codebuddy.ai/) | ide | Tencent coding IDE; free tier and optional card-required Pro trial | [Free tier: 100 credits](https://www.codebuddy.ai/docs/ide/Account/credits) |
 | [Codemaker](https://codemaker.ai/) | extension | | |
-| [Codex](https://openai.com/codex/) | own-model, cli, background | Built by OpenAI | |
-| [Command Code](https://commandcode.ai/) | cli | | |
+| [Codex](https://openai.com/codex/) | own-model, cli, background | OpenAI coding agent; local use on ChatGPT Free/Go, no Codex Cloud on those tiers | [Included on ChatGPT Free with usage limits](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) |
+| [Command Code](https://commandcode.ai/) | cli | Hosted terminal agent; preview availability, model limits and rolling caps vary | [Free preview models; Go is $1/month for $10 in usage](https://commandcode.ai/docs/resources/pricing-limits) |
 | [Conductor](https://conductor.build/) | gui | | |
 | [Continue](https://continue.dev/) | cli, oss | | |
 | [Cortex Code](https://www.snowflake.com/en/product/features/cortex/) | cli | Built by Snowflake | |
 | [Crush](https://github.com/charmbracelet/crush) | cli, oss | Built by Charm | |
 | [CTO.new](https://cto.new/) | gui | | |
-| [Cursor](https://cursor.com/) | ide, background | | [2x usage for Grok, Composer & new Cursor models](https://x.com/cursor_ai/status/2079615536963485815) |
+| [Cursor](https://cursor.com/) | ide, background | Check current Cursor plans; Grok Build is listed separately |  |
 | [Deep Agents](https://github.com/langchain-ai/deepagents) | oss | Built by LangChain | |
 | [Devin](https://devin.ai/) | background | Built by Cognition | |
-| [Devin for Terminal](https://docs.devin.ai/desktop/models) | cli | Cognition's terminal agent | [SWE-1.7 free preview through Aug 8](https://docs.devin.ai/desktop/models) |
-| [Dexto](https://github.com/truffle-ai/dexto) | cli, oss | Agent harness by Truffle AI | |
+| [Devin for Terminal](https://docs.devin.ai/desktop/models) | cli | Cognition's terminal agent; check current Devin plan and model pricing |  |
+| [Dexto](https://github.com/truffle-ai/dexto) | cli, oss | Open-source harness; separate hosted app offers weekly Auto, with cloud computers metered | [Hosted Free: weekly Auto inference](https://www.dexto.ai/pricing/) |
 | [Droid](https://factory.ai/) | cli, background | Factory's agent | |
 | [Emergent](https://emergent.sh/) | app-builder | | |
 | [Eve](https://vercel.com/blog/introducing-eve) | cli | Agent framework built by Vercel | |
-| [Firebender](https://firebender.com/) | extension | Agent for Android Studio | |
+| [Firebender](https://firebender.com/pricing) | extension | Archived: Android Studio coding agent shut down Oct 31, 2026 |  |
 | [ForgeCode](https://forgecode.dev/) | cli | | |
+| [fx](https://fx.sh/) | cli, oss | Vercel's open-source terminal agent; uses shared AI Gateway credits or other supported providers |  |
 | [Gemini CLI](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) | own-model, cli | Consumer service retired Jun 18, 2026; use Antigravity CLI | |
-| [GitHub Copilot](https://github.com/features/copilot) | | | [Existing Business/Enterprise customers get higher included credits through Sep 1](https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-organizations-and-enterprises) |
+| [GitHub Copilot](https://github.com/features/copilot) |  | Free uses automatic model selection; cloud agents are not included | [Free plan includes a limited AI credit allowance](https://docs.github.com/en/copilot/get-started/plans) |
 | [Google AI Studio](https://aistudio.google.com/) | app-builder | | |
 | [Goose](https://block.github.io/goose/) | cli, oss | Built by Block | |
-| [Grok Build](https://x.ai/news/grok-build-cli) | own-model, cli | Built by xAI | |
+| [Grok Build](https://grok.com/product/build) | own-model, cli | xAI coding agent; third-party models are billed separately | [Free plan: limited Grok and Composer usage](https://docs.grok.com/build/agents-window/help/account-and-billing/pricing) |
 | [Hermes Agent](https://hermes-agent.nousresearch.com/) | cli, oss | Built by Nous Research | |
-| [IBM Bob](https://www.ibm.com/products/bob) | ide | Built by IBM | [30-day trial with 40 Bobcoins](https://bob.ibm.com/trial) |
+| [IBM Bob](https://www.ibm.com/products/bob) | ide | IBM coding agent; check region and signup eligibility | [30-day trial with 50 Bobcoins](https://bob.ibm.com/pricing) |
 | [iFlow CLI](https://vibex.iflow.cn/t/topic/4819) | cli | Discontinued Apr 17, 2026 | |
 | [inference.sh](https://inference.sh/) | gui, oss | | |
 | [Jazz](https://github.com/lvndry/jazz) | cli, oss | | |
 | [Jules](https://jules.google/) | background | Async coding agent from Google Labs | |
 | [Junie](https://www.jetbrains.com/junie/) | extension | Built by JetBrains | [30-day JetBrains AI Pro trial](https://junie.jetbrains.com/docs/junie-ide-plugin.html) |
-| [Kilo Code](https://kilo.ai/) | oss | | [Laguna S 2.1 and Hy3 currently free](https://kilo.ai/landing/free-models) |
+| [Kilo Code](https://kilo.ai/) | oss | Auto Free rotates among eligible models; review each provider's data policy | [Auto Free: hosted models, no card or provider key](https://kilo.ai/docs/getting-started/using-kilo-for-free) |
 | [Kimchi](https://kimchi.dev/) | cli, oss | Coding platform for open-source models | |
 | [Kimi Code CLI](https://www.kimi.com/code/docs/en/) | own-model, cli, oss | Built by Moonshot AI | |
-| [Kiro](https://kiro.dev/) | ide | Built by Amazon Web Services | |
-| [Kiro CLI](https://kiro.dev/) | cli | Built by Amazon Web Services | [Eligible AWS startups: complimentary Pro+ and 1 year of promo credits; apply by Jul 31](https://kiro.dev/startups/terms/) |
+| [Kiro](https://kiro.dev/) | ide | AWS coding IDE; shares account allowance with Kiro CLI |  |
+| [Kiro CLI](https://kiro.dev/) | cli | AWS terminal agent; shared Kiro allowance, limited Sonnet 4.5 access on Free | [Free: 50 credits/month](https://kiro.dev/pricing/) |
 | [Kode](https://github.com/shareAI-lab/kode) | cli, oss | | |
 | [Lingma](https://lingma.aliyun.com/) | extension | Renamed to Qoder CN | |
 | [Loaf](https://github.com/levifig/loaf) | cli, oss | Agent harness and framework | |
 | [Lovable](https://lovable.dev/) | app-builder | | |
 | [Magic Patterns](https://www.magicpatterns.com/) | app-builder | | |
 | [MCPJam](https://www.mcpjam.com/) | oss | MCP testing platform with skills support | |
-| [Mistral Vibe](https://mistral.ai/products/vibe/code/) | own-model, cli, oss | Built by Mistral | |
+| [MiniMax Code](https://code.minimax.io/about) | gui, cli, own-model | Desktop app daily check-in rewards; CLI eligibility for those rewards is unverified | [In-app: up to 4,000 points over seven daily check-ins](https://code.minimax.io/features/ai-game-builder) |
+| [Mistral Vibe](https://mistral.ai/products/vibe/code/) | own-model, cli, oss | Mistral coding CLI; free access is limited and separate from API usage | [Free plan includes limited terminal coding](https://mistral.ai/pricing/) |
 | [Moxby](https://moxby.com/) | gui | Wraps Claude Code, Codex & Gemini | |
 | [Mux](https://github.com/coder/mux) | gui, oss | Built by Coder | |
 | [Nanocoder](https://github.com/Nano-Collective/nanocoder) | cli, oss | Local-first, multi-provider terminal coding agent | |
 | [Neovate](https://neovateai.dev/) | cli, oss | | |
-| [Ona](https://ona.com/) | background | Formerly Gitpod | [Up to $200/mo for approved OSS maintainers and contributors](https://ona.com/open-source) |
+| [Ona](https://ona.com/stories/ona-core-shutdown) | background | Archived: Ona Cloud shut down Oct 31, 2026 |  |
 | [OpenClaw](https://openclaw.ai/) | oss | Personal agent that also codes | |
-| [OpenCode](https://opencode.ai/) | cli, oss | | [6 Zen models free for a limited time](https://opencode.ai/docs/zen/) |
+| [OpenCode](https://opencode.ai/) | cli, oss | Console (formerly Zen); free models rotate and provider data policies differ | [Rotating free hosted coding models](https://opencode.ai/docs/console/models/) |
 | [OpenCode Mobile](https://github.com/dzianisv/opencode-mobile) | gui, oss | Android client for self-hosted OpenCode coding sessions | |
 | [OpenHands](https://www.openhands.dev/) | background, oss | | |
 | [OpenPaw](https://github.com/daxaur/openpaw) | oss | Setup wizard that turns Claude Code into a personal assistant | |
@@ -91,14 +93,15 @@
 | [Parallel Code](https://parallelcode.app/) | gui, oss | Desktop workspace for parallel coding-agent CLIs in isolated worktrees | |
 | [Pi](https://github.com/badlogic/pi-mono) | cli, oss | | |
 | [Pochi](https://getpochi.com/) | extension, oss | Built by TabbyML | |
+| [Posit Assistant](https://posit.co/products/ai/) | extension | R/Python coding assistant; eligible new subscribers only, then $20/month | [$5 first month includes $15 of inference credits](https://docs.posit.co/posit-ai/user/faq/) |
 | [PromptScript](https://getpromptscript.dev/) | oss | Compiles .prs prompts to agent configs | |
-| [Qoder](https://qoder.com/) | ide | Built by Alibaba | [200 free Ultimate calls for Personal plans through Jul 30](https://docs.qoder.com/events/ultimatefreecalls) |
+| [Qoder](https://qoder.com/) | ide | Alibaba coding agent; first monthly purchase only, while quantities last | [$4.90 first Lite month (1,000 credits) or $9.90 Pro (2,000)](https://docs.qoder.com/events/december-first-purchase) |
 | [Qoder CN](https://www.alibabacloud.com/help/en/lingma/billing-description) | ide | Alibaba's regional Qoder product | |
-| [Qwen Code](https://github.com/QwenLM/qwen-code) | cli, oss | Built by Alibaba | |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | cli, oss | Alibaba open-source CLI; legacy free OAuth allowance ended Apr 15, 2026 |  |
 | [Reasonix](https://reasonix.homes/) | cli, oss | DeepSeek-native terminal agent | |
 | [Replit](https://replit.com/) | app-builder | | |
 | [Roo Code](https://roocode.com/) | oss | | |
-| [Rovo Dev](https://www.atlassian.com/software/rovo-dev) | cli | | [30-day Standard upgrade trial with 2,000 credits/mo](https://support.atlassian.com/subscriptions-and-billing/docs/how-billing-works-for-rovo-dev-standard/) |
+| [Rovo Dev](https://www.atlassian.com/software/rovo-dev) | cli | Atlassian; Free eligibility and usage scoped to the Jira site | [Free: 350 credits/month per eligible user and Jira site](https://support.atlassian.com/subscriptions-and-billing/docs/how-billing-works-for-rovo-dev-standard/) |
 | [Scott AI](https://www.tryscott.ai/) | gui | | |
 | [Shep](https://github.com/shep-ai/shep) | cli, gui, oss | Local-first orchestrator for coding-agent CLIs in parallel worktrees | |
 | [Tabnine](https://www.tabnine.com/) | extension | | |
@@ -109,19 +112,20 @@
 | [Trae](https://www.trae.ai/) | ide | Built by ByteDance | |
 | [Trae CN](https://www.trae.cn/) | ide | ByteDance's regional Trae product | |
 | [Universal](https://github.com/vercel-labs/skills#supported-agents) | | Generic adapter target for unsupported agents | |
+| [Vercel AI Gateway](https://vercel.com/ai-gateway) | gateway | Shared across supported agents, including fx. Free tier: $5/month on eligible models | [Token Pass: $150/month in featured-model usage for $30/month on eligible Pro teams](https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens) |
 | [v0](https://v0.app/) | app-builder | Built by Vercel | |
 | [Vibe Kanban](https://www.vibekanban.com/) | gui | | |
-| [Warp](https://www.warp.dev/) | cli | | |
+| [Warp](https://www.warp.dev/) | cli | Free terminal with BYOK or purchased inference; no bundled Warp Agent usage on Free |  |
 | [Windsurf](https://windsurf.com/) | ide | Acquired by Cognition | |
-| [ZCode](https://zcode.z.ai/en) | gui | Desktop coding agent optimized for GLM | [~1.5x GLM quota for Coding Plan subscribers through Jul 31; 5-day first-user trial](https://zcode.z.ai/en/docs/welcome) |
+| [ZCode](https://zcode.z.ai/en) | gui | GLM desktop agent; Coding Plan subscribers can queue eligible tasks during spare capacity |  |
 | [Zed](https://zed.dev/) | ide | Technically a code editor, not an IDE | |
-| [Zencoder](https://zencoder.ai/) | extension | | |
+| [Zencoder](https://zencoder.ai/) | extension | Hosted coding agent; trial is one-time, not a recurring credit allowance | [Pro trial: 7 days or 5,000 credits](https://zencoder.ai/pricing) |
 | [Zenflow](https://zencoder.ai/download) | gui | Zencoder's desktop multi-agent orchestrator | |
 | *[Add your tool here](https://example.com/)* | *tags* | *notes* | |
 
 *Universal is a generic adapter target rather than a standalone product. Regional and product aliases are listed separately to match the [supported-agent registry](https://github.com/vercel-labs/skills#supported-agents).*
 
-Promos last checked **July 23, 2026** against [first-party sources in the promotion audit](docs/research/coding-agent-promotions-2026-07-23.md). These offers change quickly; please open a PR if one has expired or a new one launched.
+Free tiers and deals last checked **December 6, 2026** against [first-party sources in the offer audit](docs/research/coding-agent-promotions-2026-12-06.md). Credits are vendor-specific and not directly comparable. Please open a PR if an offer changes.
 
 Please open a PR if you’d like to add a new AI coding tool you’ve been enjoying or to propose a correction!
 
@@ -132,5 +136,6 @@ Note: The AI coding space moves quickly and the boundaries between different cat
 - **background**: Also called async agents, where the execution can take place remotely without the human engineer present & actively steering (e.g. Devin)
 - **app-builder**: All-in-one “vibe coding” platforms, typically a web interface that offers no-code UX (e.g. Lovable, v0)
 - **GUI**: Graphic user interface that allows the user to control one or more coding agents in parallel. Sometimes called coding agent orchestrators (e.g. Conductor).
+- **gateway**: A shared hosted inference provider, not a coding agent
 - **oss**: Open source
 - **extension**: An extension/plugin for an editor or IDE not owned by the product
