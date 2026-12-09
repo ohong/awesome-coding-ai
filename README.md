@@ -111,6 +111,7 @@
 | [Tinycloud](https://tinycloud.sh/) | cli | Agent CLI for deep video work | |
 | [Trae](https://www.trae.ai/) | ide | Built by ByteDance | |
 | [Trae CN](https://www.trae.cn/) | ide | ByteDance's regional Trae product | |
+| [Trina AX](https://github.com/trina-app/trina-ax) | gui, oss | Built by the Trina team | |
 | [Universal](https://github.com/vercel-labs/skills#supported-agents) | | Generic adapter target for unsupported agents | |
 | [Vercel AI Gateway](https://vercel.com/ai-gateway) | gateway | Shared across supported agents, including fx. Free tier: $5/month on eligible models | [Token Pass: $150/month in featured-model usage for $30/month on eligible Pro teams](https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens) |
 | [v0](https://v0.app/) | app-builder | Built by Vercel | |
