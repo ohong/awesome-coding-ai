@@ -16,6 +16,7 @@
 |------|------|-------|-------|
 | [AdaL](https://sylph.ai/) | cli | Paid hosted inference; bring your own account or key, or check student pricing |  |
 | [Agent Island](https://www.agent-island.dev/) | oss | Local status companion for Claude Code and Codex | |
+| [AGENTCode IDE](https://agentcode.win) | ide, gui, oss | Agent-friendly desktop IDE for open-source agents (Ollama, LM Studio) and for ChatGPT, Claude, Gemini, DeepSeek and Mistral | |
 | [agenttrace](https://github.com/luoyuctl/agenttrace) | cli, oss | Local TUI and reports for coding-agent session observability | |
 | [AI-Autocomplete](https://github.com/fsiovn/ai-autocomplete) | extension, oss | Lightweight BYOK inline code autocomplete for VS Code | |
 | [AiderDesk](https://github.com/hotovo/aider-desk) | gui, oss | Desktop GUI for Aider | |
