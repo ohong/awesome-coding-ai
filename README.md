@@ -95,6 +95,7 @@
 | [Pochi](https://getpochi.com/) | extension, oss | Built by TabbyML | |
 | [Posit Assistant](https://posit.co/products/ai/) | extension | R/Python coding assistant; eligible new subscribers only, then $20/month | [$5 first month includes $15 of inference credits](https://docs.posit.co/posit-ai/user/faq/) |
 | [PromptScript](https://getpromptscript.dev/) | oss | Compiles .prs prompts to agent configs | |
+| [ProPR](https://propr.dev/) | background, gui, oss | Self-hosted GitHub orchestration with parallel agent runs in isolated Docker containers and Git worktrees | |
 | [Qoder](https://qoder.com/) | ide | Alibaba coding agent; first monthly purchase only, while quantities last | [$4.90 first Lite month (1,000 credits) or $9.90 Pro (2,000)](https://docs.qoder.com/events/december-first-purchase) |
 | [Qoder CN](https://www.alibabacloud.com/help/en/lingma/billing-description) | ide | Alibaba's regional Qoder product | |
 | [Qwen Code](https://github.com/QwenLM/qwen-code) | cli, oss | Alibaba open-source CLI; legacy free OAuth allowance ended Apr 15, 2026 |  |
