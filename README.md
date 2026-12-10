@@ -104,6 +104,7 @@
 | [Rovo Dev](https://www.atlassian.com/software/rovo-dev) | cli | Atlassian; Free eligibility and usage scoped to the Jira site | [Free: 350 credits/month per eligible user and Jira site](https://support.atlassian.com/subscriptions-and-billing/docs/how-billing-works-for-rovo-dev-standard/) |
 | [Scott AI](https://www.tryscott.ai/) | gui | | |
 | [Shep](https://github.com/shep-ai/shep) | cli, gui, oss | Local-first orchestrator for coding-agent CLIs in parallel worktrees | |
+| [Singularity](https://singularity.meteorfactory.dev/) | ide, gui | Agentic Development Environment running Claude Code and Codex agents in parallel from a Kanban board | |
 | [Tabnine](https://www.tabnine.com/) | extension | | |
 | [Tabnine CLI](https://www.tabnine.com/) | cli | Tabnine's terminal agent | |
 | [Terragon](https://www.terragonlabs.com/) | gui | | |
