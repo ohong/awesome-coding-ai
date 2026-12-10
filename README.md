@@ -27,6 +27,7 @@
 | [Augment](https://www.augmentcode.com/) | cli | Auggie coding agent; check current plan and signup terms |  |
 | [Autohand Code CLI](https://autohand.ai/code/) | cli, oss | Hosted inference, BYOK or local models; hosted free tier requires eligibility | [Free: 100 hosted responses/month, 15 per rolling 5 hours](https://docs.autohand.ai/getting-started/plans-and-pricing/free) |
 | [Better Agent](https://github.com/ofekron/better-agent) | gui | Local workspace for parallel coding-agent CLI sessions | |
+| [BitFun](https://github.com/GCWing/BitFun) | gui, cli, oss | Cross-platform desktop coding and computer-use agent | |
 | [Bolt AI](https://bolt.new/) | app-builder | | |
 | [Cerebras Code](https://www.cerebras.ai/blog/introducing-cerebras-code) | cli | | |
 | [Claude Code](https://www.claude.com/product/claude-code) | own-model, cli, background | Anthropic terminal agent; Claude subscription or separately billed API usage |  |
