@@ -114,6 +114,7 @@
 | [Universal](https://github.com/vercel-labs/skills#supported-agents) | | Generic adapter target for unsupported agents | |
 | [Vercel AI Gateway](https://vercel.com/ai-gateway) | gateway | Shared across supported agents, including fx. Free tier: $5/month on eligible models | [Token Pass: $150/month in featured-model usage for $30/month on eligible Pro teams](https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens) |
 | [v0](https://v0.app/) | app-builder | Built by Vercel | |
+| [Valo](https://getvalo.dev) | gui | Workspace for AI with a live project map and per-chat control over which tools Claude Code and Codex see | |
 | [Vibe Kanban](https://www.vibekanban.com/) | gui | | |
 | [Warp](https://www.warp.dev/) | cli | Free terminal with BYOK or purchased inference; no bundled Warp Agent usage on Free |  |
 | [Windsurf](https://windsurf.com/) | ide | Acquired by Cognition | |
