@@ -22,6 +22,7 @@
 | [Amp](https://ampcode.com/) | cli | Hobby is free with your own model subscription/key; no included hosted inference |  |
 | [Antigravity](https://antigravity.google/) | ide | Google agent IDE; shared allowance across Antigravity surfaces | [Free baseline agent quota, refreshed weekly](https://antigravity.google/pricing/) |
 | [Antigravity CLI](https://antigravity.google/) | cli | Successor to Gemini CLI; shares Antigravity quota, not a separate allowance |  |
+| [AgentLink](https://jainikdroid-bit.github.io/AgentLink/) | gui | Windows/Linux coding-agent workspace with an Android companion for LAN or Tailscale sessions | Free downloads; model providers may charge separately |
 | [Anything](https://www.createanything.com/) | app-builder | | |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | oss | Chatbot platform with agent skills | |
 | [Augment](https://www.augmentcode.com/) | cli | Auggie coding agent; check current plan and signup terms |  |
