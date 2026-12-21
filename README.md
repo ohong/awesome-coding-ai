@@ -103,6 +103,7 @@
 | [Roo Code](https://roocode.com/) | oss | | |
 | [Rovo Dev](https://www.atlassian.com/software/rovo-dev) | cli | Atlassian; Free eligibility and usage scoped to the Jira site | [Free: 350 credits/month per eligible user and Jira site](https://support.atlassian.com/subscriptions-and-billing/docs/how-billing-works-for-rovo-dev-standard/) |
 | [Scott AI](https://www.tryscott.ai/) | gui | | |
+| [Seele AI](https://www.seeles.ai/) | app-builder | Generate playable games from text and test level changes in the browser | |
 | [Shep](https://github.com/shep-ai/shep) | cli, gui, oss | Local-first orchestrator for coding-agent CLIs in parallel worktrees | |
 | [Tabnine](https://www.tabnine.com/) | extension | | |
 | [Tabnine CLI](https://www.tabnine.com/) | cli | Tabnine's terminal agent | |
