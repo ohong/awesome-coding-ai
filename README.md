@@ -77,6 +77,7 @@
 | [Lovable](https://lovable.dev/) | app-builder | | |
 | [Magic Patterns](https://www.magicpatterns.com/) | app-builder | | |
 | [MCPJam](https://www.mcpjam.com/) | oss | MCP testing platform with skills support | |
+| [Meridian](https://github.com/katspaugh/meridian) | gui, oss | macOS agentic development environment with hierarchical workstreams, automated reviews and self-improving workflows | |
 | [MiniMax Code](https://code.minimax.io/about) | gui, cli, own-model | Desktop app daily check-in rewards; CLI eligibility for those rewards is unverified | [In-app: up to 4,000 points over seven daily check-ins](https://code.minimax.io/features/ai-game-builder) |
 | [Mistral Vibe](https://mistral.ai/products/vibe/code/) | own-model, cli, oss | Mistral coding CLI; free access is limited and separate from API usage | [Free plan includes limited terminal coding](https://mistral.ai/pricing/) |
 | [Moxby](https://moxby.com/) | gui | Wraps Claude Code, Codex & Gemini | |
