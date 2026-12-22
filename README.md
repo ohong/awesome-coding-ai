@@ -30,6 +30,7 @@
 | [Bolt AI](https://bolt.new/) | app-builder | | |
 | [Cerebras Code](https://www.cerebras.ai/blog/introducing-cerebras-code) | cli | | |
 | [Claude Code](https://www.claude.com/product/claude-code) | own-model, cli, background | Anthropic terminal agent; Claude subscription or separately billed API usage |  |
+| [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) | cli, oss | Local zero-dependency Rust CLI that compresses prompts/context, estimates tokens, and tracks budgets to make Claude usage limits last longer; no network/API key | |
 | [Cline](https://cline.bot/) | | | |
 | [cmux](https://www.cmux.dev/) | gui | | |
 | [Code Studio](https://www.syncfusion.com/code-studio/) | ide | Built by Syncfusion | |
