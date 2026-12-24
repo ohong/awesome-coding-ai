@@ -39,6 +39,7 @@
 | [Codex](https://openai.com/codex/) | own-model, cli, background | OpenAI coding agent; local use on ChatGPT Free/Go, no Codex Cloud on those tiers | [Included on ChatGPT Free with usage limits](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) |
 | [Command Code](https://commandcode.ai/) | cli | Hosted terminal agent; preview availability, model limits and rolling caps vary | [Free preview models; Go is $1/month for $10 in usage](https://commandcode.ai/docs/resources/pricing-limits) |
 | [Conductor](https://conductor.build/) | gui | | |
+| [Conduit](https://github.com/siddharthsivaramancode/conduit) | cli, gui, oss | Switches between free models from several providers when one hits its limit; can also run Claude Code | |
 | [Continue](https://continue.dev/) | cli, oss | | |
 | [Cortex Code](https://www.snowflake.com/en/product/features/cortex/) | cli | Built by Snowflake | |
 | [Crush](https://github.com/charmbracelet/crush) | cli, oss | Built by Charm | |
