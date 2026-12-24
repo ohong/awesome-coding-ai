@@ -78,6 +78,7 @@
 | [Magic Patterns](https://www.magicpatterns.com/) | app-builder | | |
 | [MCPJam](https://www.mcpjam.com/) | oss | MCP testing platform with skills support | |
 | [MiniMax Code](https://code.minimax.io/about) | gui, cli, own-model | Desktop app daily check-in rewards; CLI eligibility for those rewards is unverified | [In-app: up to 4,000 points over seven daily check-ins](https://code.minimax.io/features/ai-game-builder) |
+| [MinniCode](https://github.com/MinniAI-com/minnicode-cli) | cli, oss | Built by Minni AI. Open models on your own NVIDIA or OpenRouter key, Claude on your own Anthropic key, or a local model | |
 | [Mistral Vibe](https://mistral.ai/products/vibe/code/) | own-model, cli, oss | Mistral coding CLI; free access is limited and separate from API usage | [Free plan includes limited terminal coding](https://mistral.ai/pricing/) |
 | [Moxby](https://moxby.com/) | gui | Wraps Claude Code, Codex & Gemini | |
 | [Mux](https://github.com/coder/mux) | gui, oss | Built by Coder | |
