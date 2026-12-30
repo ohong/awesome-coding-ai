@@ -30,6 +30,7 @@
 | [Bolt AI](https://bolt.new/) | app-builder | | |
 | [Cerebras Code](https://www.cerebras.ai/blog/introducing-cerebras-code) | cli | | |
 | [Claude Code](https://www.claude.com/product/claude-code) | own-model, cli, background | Anthropic terminal agent; Claude subscription or separately billed API usage |  |
+| [claude-kk](https://claude.kk666.best) | gui | Desktop setup client for Claude Code (prerequisites, local config, health checks/repair/updates, quota HUD); no accounts or API endpoints provided — sign in with your own Anthropic account directly; no guarantee against account bans. Status: https://claude.kk666.best/status | |
 | [Cline](https://cline.bot/) | | | |
 | [cmux](https://www.cmux.dev/) | gui | | |
 | [Code Studio](https://www.syncfusion.com/code-studio/) | ide | Built by Syncfusion | |
