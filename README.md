@@ -19,6 +19,7 @@
 | [agenttrace](https://github.com/luoyuctl/agenttrace) | cli, oss | Local TUI and reports for coding-agent session observability | |
 | [AI-Autocomplete](https://github.com/fsiovn/ai-autocomplete) | extension, oss | Lightweight BYOK inline code autocomplete for VS Code | |
 | [AiderDesk](https://github.com/hotovo/aider-desk) | gui, oss | Desktop GUI for Aider | |
+| [Alook](https://alook.ai/multiplayer-ai) | oss | Open-source (Apache-2.0) multiplayer team chat connecting local Claude Code, Codex, OpenCode & Pi agents into shared channels; $0/seat, bring your own subscriptions | https://github.com/alookai/alook |
 | [Amp](https://ampcode.com/) | cli | Hobby is free with your own model subscription/key; no included hosted inference |  |
 | [Antigravity](https://antigravity.google/) | ide | Google agent IDE; shared allowance across Antigravity surfaces | [Free baseline agent quota, refreshed weekly](https://antigravity.google/pricing/) |
 | [Antigravity CLI](https://antigravity.google/) | cli | Successor to Gemini CLI; shares Antigravity quota, not a separate allowance |  |
