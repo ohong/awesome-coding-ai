@@ -123,7 +123,8 @@
 | [Roque](https://roque.run/) | gui | Free desktop workspace for several coding-agent CLIs, with shared project memory | |
 | [Rovo Dev](https://www.atlassian.com/software/rovo-dev) | cli | Atlassian; Free eligibility and usage scoped to the Jira site | [Free: 350 credits/month per eligible user and Jira site](https://support.atlassian.com/subscriptions-and-billing/docs/how-billing-works-for-rovo-dev-standard/) |
 | [Scott AI](https://www.tryscott.ai/) | gui | | |
-| [Seb AI](https://sebaioffical.lovable.app) | app-builder, own-model | Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1; Seb AI Studio; API available. All models trained by Seb AI Inc. | || [Seele AI](https://www.seeles.ai/) | app-builder | Generate playable games from text and test level changes in the browser | |
+| [Seb AI](https://sebaioffical.lovable.app) | app-builder, own-model | Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1; Seb AI Studio; API available. All models trained by Seb AI Inc. | ||
+| [Seele AI](https://www.seeles.ai/) | app-builder | Generate playable games from text and test level changes in the browser | |
 | [Shep](https://github.com/shep-ai/shep) | cli, gui, oss | Local-first orchestrator for coding-agent CLIs in parallel worktrees | |
 | [Sillage](https://github.com/MarlBurroW/sillage) | gui, oss | Self-hosted mobile-first web UI that drives the native Claude Code and Codex CLIs (replaces the terminal, not the agent); server-side session journal, full-text search, IDE panel, own MCP server, installable PWA. Single Docker container | |
 | [Switchdesk](https://switchdesk.dev/) | gui, oss | Desktop editor that runs Claude Code, Codex, Copilot, Cursor and Gemini through their own CLIs | |
