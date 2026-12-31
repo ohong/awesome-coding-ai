@@ -81,6 +81,7 @@
 | [Lovable](https://lovable.dev/) | app-builder | | |
 | [Magic Patterns](https://www.magicpatterns.com/) | app-builder | | |
 | [MCPJam](https://www.mcpjam.com/) | oss | MCP testing platform with skills support | |
+| [Mel](https://openmel.dev/) | cli, gui, extension | Agentic terminal: a team of AI agents plans, builds and tests side by side, with many AI models in one place. Free plan with your own API key | |
 | [Meridian](https://github.com/katspaugh/meridian) | gui, oss | macOS agentic development environment with hierarchical workstreams, automated reviews and self-improving workflows | |
 | [MiniMax Code](https://code.minimax.io/about) | gui, cli, own-model | Desktop app daily check-in rewards; CLI eligibility for those rewards is unverified | [In-app: up to 4,000 points over seven daily check-ins](https://code.minimax.io/features/ai-game-builder) |
 | [MinniCode](https://github.com/MinniAI-com/minnicode-cli) | cli, oss | Built by Minni AI. Open models on your own NVIDIA or OpenRouter key, Claude on your own Anthropic key, or a local model | |
@@ -115,8 +116,7 @@
 | [Seele AI](https://www.seeles.ai/) | app-builder | Generate playable games from text and test level changes in the browser | |
 | [Shep](https://github.com/shep-ai/shep) | cli, gui, oss | Local-first orchestrator for coding-agent CLIs in parallel worktrees | |
 | [Sillage](https://github.com/MarlBurroW/sillage) | gui, oss | Self-hosted mobile-first web UI that drives the native Claude Code and Codex CLIs (replaces the terminal, not the agent); server-side session journal, full-text search, IDE panel, own MCP server, installable PWA. Single Docker container | |
-| [Singularity](https://singularity.meteorfactory.dev/) | ide, gui | Agentic Development Environment running Claude Code and Codex agents in parallel from a Kanban board | |
-| [Super Agent](https://super-agent.team/) | gui, background | Always-on agent that runs Claude Code or Codex workers across your computers, controlled from web, phone, WeChat or Telegram | |
+| [Switchdesk](https://switchdesk.dev/) | gui, oss | Desktop editor that runs Claude Code, Codex, Copilot, Cursor and Gemini through their own CLIs | |
 | [Tabnine](https://www.tabnine.com/) | extension | | |
 | [Tabnine CLI](https://www.tabnine.com/) | cli | Tabnine's terminal agent | |
 | [Terragon](https://www.terragonlabs.com/) | gui | | |
