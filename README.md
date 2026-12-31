@@ -90,6 +90,7 @@
 | [OpenHands](https://www.openhands.dev/) | background, oss | | |
 | [OpenPaw](https://github.com/daxaur/openpaw) | oss | Setup wizard that turns Claude Code into a personal assistant | |
 | [Orchids](https://www.orchids.app/) | app-builder | | |
+| [Orkas](https://orkas.ai/claude-code-opencode-cline-orchestration/?source=gh_awesomecodingai_ohong) | gui, oss | Local desktop workspace for running installed, authenticated coding-agent CLIs in parallel | |
 | [Parallel Code](https://parallelcode.app/) | gui, oss | Desktop workspace for parallel coding-agent CLIs in isolated worktrees | |
 | [Pi](https://github.com/badlogic/pi-mono) | cli, oss | | |
 | [Pochi](https://getpochi.com/) | extension, oss | Built by TabbyML | |
