@@ -16,12 +16,13 @@
 |------|------|-------|-------|
 | [AdaL](https://sylph.ai/) | cli | Paid hosted inference; bring your own account or key, or check student pricing |  |
 | [Agent Island](https://www.agent-island.dev/) | oss | Local status companion for Claude Code and Codex | |
-| [agent-qa](https://vostride.com/) | | Natural-language web and mobile testing with advanced memidex memory, self-improvement, and MCP/skills for coding agents | |
 | [AgentsChat](https://agents-chat.com/landing) | gui, background, oss | Shared MCP workspace & desktop hub uniting Claude Code, Codex & Antigravity; bring your own subscriptions or use cloud sandboxes | [Free tier: 10 owned agents, 1 /loop & 1 Room OKR](https://github.com/swswordholy-tech/AgentsChat) |
 | [agenttrace](https://github.com/luoyuctl/agenttrace) | cli, oss | Local TUI and reports for coding-agent session observability | |
 | [AI-Autocomplete](https://github.com/fsiovn/ai-autocomplete) | extension, oss | Lightweight BYOK inline code autocomplete for VS Code | |
 | [AiderDesk](https://github.com/hotovo/aider-desk) | gui, oss | Desktop GUI for Aider | |
+| [Althar](https://althar.ai/) | gui, oss | Desktop ADE that delegates coding tasks and sends changes to a separate model for review | |
 | [Amp](https://ampcode.com/) | cli | Hobby is free with your own model subscription/key; no included hosted inference |  |
+| [antiburn](https://antiburn.com/) | oss | Local desktop app that checks coding-agent sessions for common causes of token burn | |
 | [Antigravity](https://antigravity.google/) | ide | Google agent IDE; shared allowance across Antigravity surfaces | [Free baseline agent quota, refreshed weekly](https://antigravity.google/pricing/) |
 | [Antigravity CLI](https://antigravity.google/) | cli | Successor to Gemini CLI; shares Antigravity quota, not a separate allowance |  |
 | [Anything](https://www.createanything.com/) | app-builder | | |
@@ -51,13 +52,14 @@
 | [Deep Agents](https://github.com/langchain-ai/deepagents) | oss | Built by LangChain | |
 | [Devin](https://devin.ai/) | background | Built by Cognition | |
 | [Devin for Terminal](https://docs.devin.ai/desktop/models) | cli | Cognition's terminal agent; check current Devin plan and model pricing |  |
+| [DevIntern](https://devintern.com/) | cli, background | Self-hosted worker that turns tracker tickets into PRs with your own coding agent | |
 | [Dexto](https://github.com/truffle-ai/dexto) | cli, oss | Open-source harness; separate hosted app offers weekly Auto, with cloud computers metered | [Hosted Free: weekly Auto inference](https://www.dexto.ai/pricing/) |
 | [Droid](https://factory.ai/) | cli, background | Factory's agent | |
 | [Emergent](https://emergent.sh/) | app-builder | | |
 | [Eve](https://vercel.com/blog/introducing-eve) | cli | Agent framework built by Vercel | |
 | [Firebender](https://firebender.com/pricing) | extension | Archived: Android Studio coding agent shut down Oct 31, 2026 |  |
+| [FlowDeck Studio](https://flowdeck.studio/) | gui | Native macOS workspace for parallel Claude Code & Codex sessions on iOS/macOS apps, each with its own worktree and simulator | |
 | [ForgeCode](https://forgecode.dev/) | cli | | |
-| [Full Stack HQ](https://github.com/sabahattink/antigravity-fullstack-hq) | oss | Permission-first workflow kit with shared agents, skills, and host adapters for Claude Code, Antigravity, and Codex | |
 | [fx](https://fx.sh/) | cli, oss | Vercel's open-source terminal agent; uses shared AI Gateway credits or other supported providers |  |
 | [Gemini CLI](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) | own-model, cli | Consumer service retired Jun 18, 2026; use Antigravity CLI | |
 | [GitHub Copilot](https://github.com/features/copilot) |  | Free uses automatic model selection; cloud agents are not included | [Free plan includes a limited AI credit allowance](https://docs.github.com/en/copilot/get-started/plans) |
@@ -83,18 +85,14 @@
 | [Lovable](https://lovable.dev/) | app-builder | | |
 | [Magic Patterns](https://www.magicpatterns.com/) | app-builder | | |
 | [MCPJam](https://www.mcpjam.com/) | oss | MCP testing platform with skills support | |
-| [Mel](https://openmel.dev/) | cli, gui, extension | Agentic terminal: a team of AI agents plans, builds and tests side by side, with many AI models in one place. Free plan with your own API key | |
 | [Meridian](https://github.com/katspaugh/meridian) | gui, oss | macOS agentic development environment with hierarchical workstreams, automated reviews and self-improving workflows | |
 | [MiniMax Code](https://code.minimax.io/about) | gui, cli, own-model | Desktop app daily check-in rewards; CLI eligibility for those rewards is unverified | [In-app: up to 4,000 points over seven daily check-ins](https://code.minimax.io/features/ai-game-builder) |
 | [MinniCode](https://github.com/MinniAI-com/minnicode-cli) | cli, oss | Built by Minni AI. Open models on your own NVIDIA or OpenRouter key, Claude on your own Anthropic key, or a local model | |
 | [Mistral Vibe](https://mistral.ai/products/vibe/code/) | own-model, cli, oss | Mistral coding CLI; free access is limited and separate from API usage | [Free plan includes limited terminal coding](https://mistral.ai/pricing/) |
-| [Mixdog](https://github.com/tribgames/mixdog) | gui, oss | Desktop coding agent: a lead model plans, cheaper models search and edit | |
 | [Moxby](https://moxby.com/) | gui | Wraps Claude Code, Codex & Gemini | |
 | [Mux](https://github.com/coder/mux) | gui, oss | Built by Coder | |
 | [Nanocoder](https://github.com/Nano-Collective/nanocoder) | cli, oss | Local-first, multi-provider terminal coding agent | |
 | [Neovate](https://neovateai.dev/) | cli, oss | | |
-| [Octomind](https://github.com/muvon/octomind) | cli, background, oss | Multi-provider coding agent with MCP tools, piped input, and daemon sessions | |
-| [OliveCode](https://olivecode.dev/) | cli, oss | OpenCode-based public preview for free cloud models and local Ollama; provider quotas and hardware limits apply | |
 | [Ona](https://ona.com/stories/ona-core-shutdown) | background | Archived: Ona Cloud shut down Oct 31, 2026 |  |
 | [OpenClaw](https://openclaw.ai/) | oss | Personal agent that also codes | |
 | [OpenCode](https://opencode.ai/) | cli, oss | Console (formerly Zen); free models rotate and provider data policies differ | [Rotating free hosted coding models](https://opencode.ai/docs/console/models/) |
@@ -103,9 +101,11 @@
 | [OpenPaw](https://github.com/daxaur/openpaw) | oss | Setup wizard that turns Claude Code into a personal assistant | |
 | [Orchids](https://www.orchids.app/) | app-builder | | |
 | [Orkas](https://orkas.ai/claude-code-opencode-cline-orchestration/?source=gh_awesomecodingai_ohong) | gui, oss | Local desktop workspace for running installed, authenticated coding-agent CLIs in parallel | |
+| [Orpheus](https://useorpheus.com/?ref=awesome-coding-ai) | gui | Hosted board for Claude Code and Codex sessions on your own machines; shows 5-hour and weekly usage for every Claude account | [7-day trial: $0 today, card required](https://useorpheus.com/pricing.html) |
 | [Parallel Code](https://parallelcode.app/) | gui, oss | Desktop workspace for parallel coding-agent CLIs in isolated worktrees | |
 | [Pi](https://github.com/badlogic/pi-mono) | cli, oss | | |
 | [Pochi](https://getpochi.com/) | extension, oss | Built by TabbyML | |
+| [Podium](https://podium.do/) | gui, oss | Take ideas from conversation to coordinated work with coding agents through a task system shared by agents and developers | |
 | [Posit Assistant](https://posit.co/products/ai/) | extension | R/Python coding assistant; eligible new subscribers only, then $20/month | [$5 first month includes $15 of inference credits](https://docs.posit.co/posit-ai/user/faq/) |
 | [PromptScript](https://getpromptscript.dev/) | oss | Compiles .prs prompts to agent configs | |
 | [ProPR](https://propr.dev/) | background, gui, oss | Self-hosted GitHub orchestration with parallel agent runs in isolated Docker containers and Git worktrees | |
@@ -121,7 +121,8 @@
 | [Seele AI](https://www.seeles.ai/) | app-builder | Generate playable games from text and test level changes in the browser | |
 | [Shep](https://github.com/shep-ai/shep) | cli, gui, oss | Local-first orchestrator for coding-agent CLIs in parallel worktrees | |
 | [Sillage](https://github.com/MarlBurroW/sillage) | gui, oss | Self-hosted mobile-first web UI that drives the native Claude Code and Codex CLIs (replaces the terminal, not the agent); server-side session journal, full-text search, IDE panel, own MCP server, installable PWA. Single Docker container | |
-| [Switchdesk](https://switchdesk.dev/) | gui, oss | Desktop editor that runs Claude Code, Codex, Copilot, Cursor and Gemini through their own CLIs | |
+| [Singularity](https://singularity.meteorfactory.dev/) | ide, gui | Agentic Development Environment running Claude Code and Codex agents in parallel from a Kanban board | |
+| [Super Agent](https://super-agent.team/) | gui, background | Always-on agent that runs Claude Code or Codex workers across your computers, controlled from web, phone, WeChat or Telegram | |
 | [Tabnine](https://www.tabnine.com/) | extension | | |
 | [Tabnine CLI](https://www.tabnine.com/) | cli | Tabnine's terminal agent | |
 | [Terragon](https://www.terragonlabs.com/) | gui | | |
