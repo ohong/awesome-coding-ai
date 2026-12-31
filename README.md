@@ -121,6 +121,7 @@
 | [v0](https://v0.app/) | app-builder | Built by Vercel | |
 | [Valo](https://getvalo.dev) | gui | Workspace for AI with a live project map and per-chat control over which tools Claude Code and Codex see | |
 | [Vibe Kanban](https://www.vibekanban.com/) | gui | | |
+| [VibeFree](https://vibefree.dev/) | cli, extension | Free ad-supported coding agent in the terminal and VS Code, plus web and Android chat; no API key | [Free, no card: short ads fund each turn](https://vibefree.dev) |
 | [Warp](https://www.warp.dev/) | cli | Free terminal with BYOK or purchased inference; no bundled Warp Agent usage on Free |  |
 | [Windsurf](https://windsurf.com/) | ide | Acquired by Cognition | |
 | [ZCode](https://zcode.z.ai/en) | gui | GLM desktop agent; Coding Plan subscribers can queue eligible tasks during spare capacity |  |
