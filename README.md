@@ -109,6 +109,7 @@
 | [Reasonix](https://reasonix.homes/) | cli, oss | DeepSeek-native terminal agent | |
 | [Replit](https://replit.com/) | app-builder | | |
 | [Roo Code](https://roocode.com/) | oss | | |
+| [Roque](https://roque.run/) | gui | Free desktop workspace for several coding-agent CLIs, with shared project memory | |
 | [Rovo Dev](https://www.atlassian.com/software/rovo-dev) | cli | Atlassian; Free eligibility and usage scoped to the Jira site | [Free: 350 credits/month per eligible user and Jira site](https://support.atlassian.com/subscriptions-and-billing/docs/how-billing-works-for-rovo-dev-standard/) |
 | [Scott AI](https://www.tryscott.ai/) | gui | | |
 | [Seele AI](https://www.seeles.ai/) | app-builder | Generate playable games from text and test level changes in the browser | |
