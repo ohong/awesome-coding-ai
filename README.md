@@ -85,7 +85,7 @@
 | [Loaf](https://github.com/levifig/loaf) | cli, oss | Agent harness and framework | |
 | [Lovable](https://lovable.dev/) | app-builder | | |
 | [Magic Patterns](https://www.magicpatterns.com/) | app-builder | | |
-| [MartLLM](https://martllm.com/?ref=agent:awesome-coding-ai) | gateway | One prepaid key shared across Claude Code, Codex, Cline, Kilo Code and OpenCode, OpenAI- and Anthropic-compatible; runs open models such as DeepSeek V4 Pro (no Claude or GPT models) | |
+| [MartLLM](https://martllm.com/) | gateway | Prepaid access to open models from Claude Code, Codex, Cline, Kilo Code and OpenCode | |
 | [MCPJam](https://www.mcpjam.com/) | oss | MCP testing platform with skills support | |
 | [Mel](https://openmel.dev/) | cli, gui, extension | Agentic terminal: a team of AI agents plans, builds and tests side by side, with many AI models in one place. Free plan with your own API key | |
 | [Meridian](https://github.com/katspaugh/meridian) | gui, oss | macOS agentic development environment with hierarchical workstreams, automated reviews and self-improving workflows | |
