@@ -14,6 +14,7 @@
 
 | Name | Tags | Notes | Promo |
 |------|------|-------|-------|
+| [9RouterX](https://github.com/yanstd888/9routerx) | gateway, oss | Single-binary Go self-hosted LLM gateway with multi-provider failover and per-key budgets for Claude Code, Codex, Cursor, Cline, and OpenCode | |
 | [AdaL](https://sylph.ai/) | cli | Paid hosted inference; bring your own account or key, or check student pricing |  |
 | [Agent Island](https://www.agent-island.dev/) | oss | Local status companion for Claude Code and Codex | |
 | [agent-qa](https://vostride.com/) | | Natural-language web and mobile testing with advanced memidex memory, self-improvement, and MCP/skills for coding agents | |
