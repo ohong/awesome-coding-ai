@@ -33,6 +33,7 @@
 | [Better Agent](https://github.com/ofekron/better-agent) | gui | Local workspace for parallel coding-agent CLI sessions | |
 | [BitFun](https://github.com/GCWing/BitFun) | gui, cli, oss | Cross-platform desktop coding and computer-use agent | |
 | [Bolt AI](https://bolt.new/) | app-builder | | |
+| [Caspian](https://caspian.md/) | gui, cli, oss | Desktop app and CLI that runs Claude Code, Codex and Gemini CLI on your existing plans, plus local Ollama models and OpenRouter; carries project context to the next tool when one hits its limit | |
 | [Cerebras Code](https://www.cerebras.ai/blog/introducing-cerebras-code) | cli | | |
 | [Claude Code](https://www.claude.com/product/claude-code) | own-model, cli, background | Anthropic terminal agent; Claude subscription or separately billed API usage |  |
 | [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) | cli, oss | Local zero-dependency Rust CLI that compresses prompts/context, estimates tokens, and tracks budgets to make Claude usage limits last longer; no network/API key | |
