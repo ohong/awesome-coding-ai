@@ -56,7 +56,7 @@
 | [Devin for Terminal](https://docs.devin.ai/desktop/models) | cli | Cognition's terminal agent; check current Devin plan and model pricing |  |
 | [Dexto](https://github.com/truffle-ai/dexto) | cli, oss | Open-source harness; separate hosted app offers weekly Auto, with cloud computers metered | [Hosted Free: weekly Auto inference](https://www.dexto.ai/pricing/) |
 | [Droid](https://factory.ai/) | cli, background | Factory's agent | |
-| [DSH Explore](https://dshapp.ai/plugin?lang=en) | extension | DeepSeek Harness plugin for trying interactive projects and drafting coding prompts from supported examples | |
+| [DSH Explore](https://dshapp.ai/plugin?lang=en) | | DeepSeek Harness plugin for trying interactive projects and drafting coding prompts from supported examples | |
 | [Emergent](https://emergent.sh/) | app-builder | | |
 | [Eve](https://vercel.com/blog/introducing-eve) | cli | Agent framework built by Vercel | |
 | [Firebender](https://firebender.com/pricing) | extension | Archived: Android Studio coding agent shut down Oct 31, 2026 |  |
