@@ -123,6 +123,7 @@
 | [Qoder CN](https://www.alibabacloud.com/help/en/lingma/billing-description) | ide | Alibaba's regional Qoder product | |
 | [Qwen Code](https://github.com/QwenLM/qwen-code) | cli, oss | Alibaba open-source CLI; legacy free OAuth allowance ended Apr 15, 2026 |  |
 | [Reasonix](https://reasonix.homes/) | cli, oss | DeepSeek-native terminal agent | |
+| [Remembrance](https://remembrance.dev/docs/remembrancer) | | Claude Code and Codex plugins that find and reuse reviewed coding skills | |
 | [Replit](https://replit.com/) | app-builder | | |
 | [Roo Code](https://roocode.com/) | oss | | |
 | [Roque](https://roque.run/) | gui | Free desktop workspace for several coding-agent CLIs, with shared project memory | |
