@@ -57,6 +57,7 @@
 | [Devin](https://devin.ai/) | background | Built by Cognition | |
 | [Devin for Terminal](https://docs.devin.ai/desktop/models) | cli | Cognition's terminal agent; check current Devin plan and model pricing |  |
 | [Dexto](https://github.com/truffle-ai/dexto) | cli, oss | Open-source harness; separate hosted app offers weekly Auto, with cloud computers metered | [Hosted Free: weekly Auto inference](https://www.dexto.ai/pricing/) |
+| [DinGo for Codex](https://cedar15243.github.io/dingo-for-codex/en/) | | Chinese-language companion for Codex on Windows. Compare prompt rewrites and edit suggested follow-ups before sending. | |
 | [Droid](https://factory.ai/) | cli, background | Factory's agent | |
 | [Emergent](https://emergent.sh/) | app-builder | | |
 | [Eve](https://vercel.com/blog/introducing-eve) | cli | Agent framework built by Vercel | |
