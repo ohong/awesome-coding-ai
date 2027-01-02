@@ -85,6 +85,7 @@
 | [Kiro](https://kiro.dev/) | ide | AWS coding IDE; shares account allowance with Kiro CLI |  |
 | [Kiro CLI](https://kiro.dev/) | cli | AWS terminal agent; shared Kiro allowance, limited Sonnet 4.5 access on Free | [Free: 50 credits/month](https://kiro.dev/pricing/) |
 | [Kode](https://github.com/shareAI-lab/kode) | cli, oss | | |
+| [Lair](https://lair.one/?lang=en) | gui, oss | Desktop app that runs Claude Code and Codex side by side and continues chats you started in the terminal | |
 | [LetThemBuild](https://letthembuild.com/) | gui, cli | One model writes, models from other vendors review and re-run the tests | |
 | [Lingma](https://lingma.aliyun.com/) | extension | Renamed to Qoder CN | |
 | [Loaf](https://github.com/levifig/loaf) | cli, oss | Agent harness and framework | |
