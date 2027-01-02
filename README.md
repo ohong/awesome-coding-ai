@@ -71,7 +71,7 @@
 | [IBM Bob](https://www.ibm.com/products/bob) | ide | IBM coding agent; check region and signup eligibility | [30-day trial with 50 Bobcoins](https://bob.ibm.com/pricing) |
 | [iFlow CLI](https://vibex.iflow.cn/t/topic/4819) | cli | Discontinued Apr 17, 2026 | |
 | [inference.sh](https://inference.sh/) | gui, oss | | |
-| [Infron](https://infron.ai/docs/frameworks-and-integrations/opencode) | gateway | OpenCode can use the OpenAI-compatible endpoint with vendor-prefixed model IDs | |
+| [Infron](https://infron.ai/) | gateway | OpenAI-compatible inference gateway for coding agents such as OpenCode | |
 | [Jazz](https://github.com/lvndry/jazz) | cli, oss | | |
 | [Jules](https://jules.google/) | background | Async coding agent from Google Labs | |
 | [Junie](https://www.jetbrains.com/junie/) | extension | Built by JetBrains | [30-day JetBrains AI Pro trial](https://junie.jetbrains.com/docs/junie-ide-plugin.html) |
