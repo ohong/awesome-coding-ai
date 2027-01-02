@@ -136,6 +136,7 @@
 | [Tabnine CLI](https://www.tabnine.com/) | cli | Tabnine's terminal agent | |
 | [Terragon](https://www.terragonlabs.com/) | gui | | |
 | [Terramind](https://nucleus.terramind.com/) | cli | | |
+| [TheGitAI](https://thegit.ai/) | cli, gui | Multimodal AI coding agent with a CLI and desktop app, an optional Chrome extension, and optional computer use on Linux (Wayland and X11), macOS and Windows 11, on your screen or a separate background screen (Linux and macOS). | [50% off your first Plus or Pro payment](https://thegit.ai/pricing) |
 | [Tinycloud](https://tinycloud.sh/) | cli | Agent CLI for deep video work | |
 | [Trae](https://www.trae.ai/) | ide | Built by ByteDance | |
 | [Trae CN](https://www.trae.cn/) | ide | ByteDance's regional Trae product | |
